@@ -1,4 +1,4 @@
-# Start and reset the CyberForge lab
+# Start and reset the CyberForge lab Industry 4.0 for Advanced Manufacturing Systems
 
 1. Get the approved management address, account and realm from the lab facilitator. Connect to the authorized management network or use the physical console. Confirm that the vulnerable range is isolated from production networks and the public internet before starting an exercise.
 2. Power on the Dell Proxmox host. Open `https://<proxmox-management-address>:8006`, verify the server identity with the facilitator, and sign in using your assigned realm. The report lists `192.168.0.137` for the Proxmox host agent. Verify the current management address at the host console.
